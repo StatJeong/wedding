@@ -286,7 +286,7 @@ const INFO = {
   music: true,
 
   // images 폴더의 사진 파일 이름. 이 순서대로 옆으로 넘겨집니다.
-  photos: ["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg","photo5.jpg","photo6.jpg","photo7.jpg","photo8.jpg","photo9.jpg"]
+  photos: ["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg","photo5.jpg","photo6.jpg","photo7.jpg","photo8.jpg","photo9.jpg","photo10.jpg","photo11.jpg","photo12.jpg","photo13.jpg","photo14.jpg","photo15.jpg","photo16.jpg","photo17.jpg","photo18.jpg","photo19.jpg","photo20.jpg"]
 };
 /* ==========================================================
    ▲▲▲ 여기까지 ▲▲▲  아래는 건드리지 않아도 됩니다
@@ -347,7 +347,7 @@ $("calMonth").textContent = `${d.year}. ${d.month}`;
 (function(){
   const strip = $("gallery"), total = INFO.photos.length;
   INFO.photos.forEach((p,i) => strip.insertAdjacentHTML("beforeend",
-    `<img src="images/${p}" alt="사진 ${i+1}" draggable="false">`));
+    `<img src="images/${p}" alt="사진 ${i+1}" width="1066" height="1600" loading="${i<4?"eager":"lazy"}" decoding="async" draggable="false">`));
   const imgs = () => [...strip.querySelectorAll("img")];
   const cur = () => {
     const c = strip.scrollLeft + strip.clientWidth / 2; let best = 0, bd = Infinity;
