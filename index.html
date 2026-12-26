@@ -16,17 +16,17 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 
 <style>
   :root{
-    --bg:#f6f2ec; --paper:#fffdf9; --ink:#3d3530; --sub:#8a7e74;
-    --line:#e6ddd2; --accent:#a8836a; --accent-soft:#f1e7dd;
+    --bg:#f6f2ec; --paper:#fffdf9; --ink:#2a2320; --sub:#5a4f46;
+    --line:#e6ddd2; --accent:#8c654c; --accent-soft:#f1e7dd;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{-webkit-text-size-adjust:100%;touch-action:pan-x pan-y}
   body{touch-action:pan-x pan-y}
-  body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",sans-serif;font-weight:300;line-height:1.8;word-break:keep-all}
+  body{background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",sans-serif;font-weight:400;line-height:1.8;word-break:keep-all}
   .wrap{max-width:440px;margin:0 auto;background:var(--paper);min-height:100vh;overflow:hidden}
   section{padding:64px 28px;text-align:center}
   .serif{font-family:"Gowun Batang",serif}
@@ -37,6 +37,9 @@
   img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
   .cover img{pointer-events:none}
   .gallery-strip img{cursor:pointer}
+
+  /* 명조 글씨 살짝 굵게 (숫자를 키우면 더 굵어짐) */
+  .cover-names,h2,.greeting .gt,.cal-month,.venue-name,.closing p{-webkit-text-stroke:.3px currentColor}
 
   /* 표지 */
   .cover{padding:0}
@@ -111,7 +114,7 @@
   .map-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:360px;margin:0 auto}
   .map-row .btn{min-width:0;padding:11px 6px}
   .addr-copy{margin-top:12px;background:none;border:0;font:inherit;font-size:13px;color:var(--sub);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px}
-  footer{padding:24px;text-align:center;font-size:11px;color:#bbb0a5}
+  footer{padding:24px;text-align:center;font-size:11px;color:#8a7e74}
 
   .bgm-btn{position:fixed;top:14px;right:max(14px,calc(50% - 220px + 14px));z-index:40;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(255,253,249,.88);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--accent);padding:0}
   .bgm-btn svg{width:18px;height:18px}
